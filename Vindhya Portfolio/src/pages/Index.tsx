@@ -61,7 +61,7 @@ const Index = () => {
       <Navbar scroll={scroll} activeSection={activeSection} />
       <Particles />
       <main ref={containerRef} data-scroll-container>
-        <Hero />
+        <Hero scroll={scroll}/>
         <About />
         <Projects />
         <Contact />
